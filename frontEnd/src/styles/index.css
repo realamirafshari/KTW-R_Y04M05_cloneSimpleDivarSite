@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "YekanBakh", sans-serif;
+  --color-primary: #ef4056;
+}
